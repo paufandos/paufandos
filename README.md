@@ -1,6 +1,6 @@
 # Pau Fandos
 
-Full-stack software engineer, over four years of experience · Java, Spring, Angular and AI.
+Ssoftware engineer, over four years of experience · Java, Spring, Angular and AI.
 
 [Website in English](https://paufandos.com/en/) · [Web en castellano](https://paufandos.com/) · [LinkedIn](https://www.linkedin.com/in/paufandos/)
 
@@ -30,6 +30,6 @@ Java · Spring Boot · Hibernate · MySQL · Angular
 
 ### [This website](https://github.com/paufandos/portfolio)
 
-A static portfolio in Spanish and English, built with HTML and CSS. Playwright checks both versions on desktop, tablet and mobile before GitHub Actions deploys them to GitHub Pages.
+A static portfolio, built with HTML and CSS. Playwright checks both versions on desktop, tablet and mobile before GitHub Actions deploys them to GitHub Pages.
 
 [CV in English (PDF)](https://paufandos.com/assets/cv/pau-fandos-cv-en.pdf) · [CV en castellano (PDF)](https://paufandos.com/assets/cv/pau-fandos-cv-es.pdf)
